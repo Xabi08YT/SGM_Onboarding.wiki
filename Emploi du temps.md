@@ -12,6 +12,8 @@ Pour récupérer ces informations, il faut se rendre dans promotions puis sélec
 
 Ensuite, rendez vous sur [ce lien](https://iutonboarding.duckdns.org/sgm/icalGen) et collez le lien dans le champ de texte tout en haut. Cela vous donnera la version dans le champ associé. Ensuite, entrez la dans le bon champ sur la page du panel admin.
 
+__Il est obligatoire de cliquer sur envoyer pour enregistrer les modifications !__
+
 ## Création du contenu du fichier icals
 
 Le fichiers icals, lui, doit être créé à la main. Un example ressemble à ceci:
@@ -138,8 +140,28 @@ Pour récupérer les ID des différents ICALs, il faudra s'en occuper manuelleme
 
 Pour récupérer l'ID d'ical d'une classe, il suffit de spécifier celle-ci dans le champ entouré en rouge. La suite de la procédure reste la même.
 
+### Appliquer les changements
+
+Une fois le fichier JSON entièrement terminé, vous pourrez l'appliquer depuis le même panel que la version.
+
+### Modifier le fichier JSON utilisé
+
+Pour éditer le fichier JSON utilisé, il vous suffit d'aller sur le panel admin de l'affichage, dans l'onglet dédié à hyperplanning et vous pouvez récupérer le fichier en cours d'utilisation depuis le champs du bas. Passez le dans le premier outil détaillé dans la section ci-dessous, et vous pourrez le modifier. Ensuite, controlez sa syntaxe et remplacez l'ancien par le nouveau dans le champ du panel admin.
+
 ## Outils pour manipuler le json plus aisaiment
 
 - [Revenir à un JSON lisible pour un humain](https://jsonformatter.org/)
+- [Controler la syntaxe du fichier JSON](https://jsonformatter.org/json-parser)
 
 ## Problèmes récurrents
+
+1. Un ical a expiré
+
+Pour savoir quel ical à expiré, rendez-vous sur [ce lien](https://iutonboarding.duckdns.org/sgm/) puis faites click droit, inspecter. Dans la console devrait apparaître une erreur 404 comme celle-ci:
+![ICAL expiré erreur](imgs/EDT/erreur.png)
+
+Copiez le lien après le GET et collez le dans le champs du haut de [cette page](https://iutonboarding.duckdns.org/sgm/icalGen). Vous aurez l'ID d'ICAL fautif dans le champ tout en bas.
+
+2. Un groupe spécial de SAE ne s'affiche pas / l'écran n'affiche pas les emplois du temps alors que je viens de modifier le JSON recensant les icals
+
+Les groupes spéciaux de SAE ne sont pas supportés.
